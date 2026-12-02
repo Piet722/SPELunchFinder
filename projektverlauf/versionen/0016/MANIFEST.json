@@ -1,0 +1,154 @@
+{
+    "schemaVersion":  1,
+    "version":  "0016",
+    "capturedOn":  "2026-12-02",
+    "purpose":  "E-023 – Anspruchsvollere Krümel-Kletterei",
+    "artifacts":  {
+                      "IDEEN.md":  {
+                                       "sha256":  "75d83e8b7f62bfd2e11298f0382da47c50976213ab3706d1170ab16debc473f6",
+                                       "bytes":  10644
+                                   },
+                      "VISION.md":  {
+                                        "sha256":  "ab360dda540ce5a1e68bbc27c7e229c36e8d445d8978bf9204d70abb5b3e24f8",
+                                        "bytes":  7356
+                                    },
+                      "SPEZIFIKATION.md":  {
+                                               "sha256":  "a37b63920631bee130db8ab970ddfcb0626e0da4f83ab538f777296c413f7017",
+                                               "bytes":  27799
+                                           },
+                      "DESIGN.md":  {
+                                        "sha256":  "47bff15f181e11a8ac139debb07dd7487f5af7654330373a29e32c5597ed7be3",
+                                        "bytes":  14245
+                                    },
+                      "TECHNIK.md":  {
+                                         "sha256":  "9bae091b8250df3750cacffcfc6746d5e35878a8450a4d1e877fe49c1c99c01f",
+                                         "bytes":  22364
+                                     },
+                      "ENTSCHEIDUNGEN.md":  {
+                                                "sha256":  "ee19cc08a4b263e39f4df443181e03b63a3998a59e548f80dd5cde029d30330f",
+                                                "bytes":  13793
+                                            },
+                      "REGELN.md":  {
+                                        "sha256":  "8fe52ab63e33489f77dd89f8813bcd26aac757abb1efcfc1bd9d86b4fefe3080",
+                                        "bytes":  8617
+                                    },
+                      "VERLAUF.md":  {
+                                         "sha256":  "008fd166db92ab599ee1ff2954b059367cee6686c8062a0c29cc0879ef8bca0c",
+                                         "bytes":  28988
+                                     }
+                  },
+    "projectInstructions":  {
+                                "file":  "AGENTS-projekt.txt",
+                                "sha256":  "ae8cd99a08529c263363d659800b1e7606b6854d7410a58fc02f56fca493f5d8",
+                                "bytes":  5694
+                            },
+    "application":  {
+                        "anwendung/Lunchfinder starten.cmd":  {
+                                                                  "sha256":  "349cb5d472fda0b0e339e2882b053fd16f4c5d1bdb06ef62e0f703bc1ff5cf7b",
+                                                                  "bytes":  217
+                                                              },
+                        "anwendung/app.js":  {
+                                                 "sha256":  "42ed4d0f34272532bc41bce153119e20983e0d64f4260f5fdd89a7478ab26b6d",
+                                                 "bytes":  28301
+                                             },
+                        "anwendung/config.js":  {
+                                                    "sha256":  "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+                                                    "bytes":  708
+                                                },
+                        "anwendung/data.js":  {
+                                                  "sha256":  "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+                                                  "bytes":  6063
+                                              },
+                        "anwendung/domain.js":  {
+                                                    "sha256":  "46d49ded878db343af9929d3b07d004a400b8478402656c660642dc1800121ca",
+                                                    "bytes":  5922
+                                                },
+                        "anwendung/failover-tests.mjs":  {
+                                                             "sha256":  "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b",
+                                                             "bytes":  4469
+                                                         },
+                        "anwendung/feature-tests.mjs":  {
+                                                            "sha256":  "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+                                                            "bytes":  6598
+                                                        },
+                        "anwendung/game-tests.mjs":  {
+                                                         "sha256":  "454c991c01c78fcf093650126ca589c72b6113184ea31e6d58edc5612bd7d34d",
+                                                         "bytes":  5817
+                                                     },
+                        "anwendung/game.js":  {
+                                                  "sha256":  "edeaef487d9a0be044c46be93509977bc2a833af80c74cc884107eea76dbe2c1",
+                                                  "bytes":  7768
+                                              },
+                        "anwendung/index.html":  {
+                                                     "sha256":  "2fce6eb129b8494e833e288066167129f8a1f979f143ce9aa4d3047bec5c2924",
+                                                     "bytes":  23276
+                                                 },
+                        "anwendung/live-tests.mjs":  {
+                                                         "sha256":  "c659829dbe58578784cfbd476b5f3318d8ee529e1446d04c2a609f24885172d8",
+                                                         "bytes":  17203
+                                                     },
+                        "anwendung/live-ui.js":  {
+                                                     "sha256":  "28a5e773b47c362fe76bedeb9528980d9894b023fbdd045a317718e2e88dc39a",
+                                                     "bytes":  7623
+                                                 },
+                        "anwendung/live.js":  {
+                                                  "sha256":  "86c0f568350d1b7bbe2e61c255bd8dac3fe8028fcfc58cd7076c7f59e701990b",
+                                                  "bytes":  9761
+                                              },
+                        "anwendung/map-tests.mjs":  {
+                                                        "sha256":  "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+                                                        "bytes":  4315
+                                                    },
+                        "anwendung/map.js":  {
+                                                 "sha256":  "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+                                                 "bytes":  5070
+                                             },
+                        "anwendung/package.json":  {
+                                                       "sha256":  "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+                                                       "bytes":  302
+                                                   },
+                        "anwendung/server.mjs":  {
+                                                     "sha256":  "3be5cb3bd5da7d48a8ffaccc296e8770bde6d1ba467374ca24d6494274a1975f",
+                                                     "bytes":  1812
+                                                 },
+                        "anwendung/styles.css":  {
+                                                     "sha256":  "d7b153d09967bca585512e18921ab2b1a4efe9c0ddb5f934e589bacbf675b984",
+                                                     "bytes":  51454
+                                                 },
+                        "anwendung/tests.mjs":  {
+                                                    "sha256":  "b57a1756b1a5b069f78ed9040a624a8ec3edac79260b03c2181b4d3f1b416a55",
+                                                    "bytes":  5360
+                                                },
+                        "anwendung/theme-tests.mjs":  {
+                                                          "sha256":  "288b490b29d8cdc7bf95090428f85500bc45f2714a9935bd618e425953801753",
+                                                          "bytes":  4358
+                                                      },
+                        "anwendung/theme.js":  {
+                                                   "sha256":  "31629dc150ea7f74d5bd335e15112cce92b78d2f84737bcb6e67686c85f6262a",
+                                                   "bytes":  1695
+                                               },
+                        "anwendung/jump.js":  {
+                                                  "sha256":  "3e852fc87a23ef1a18df2618e2fabdff234c8a725c5267c79844db524ef18ab7",
+                                                  "bytes":  9834
+                                              },
+                        "anwendung/jump-tests.mjs":  {
+                                                         "sha256":  "e1262b66f0377d3d867cbe48db9338e419ab2e3fe8016760f9210cbe62a355f4",
+                                                         "bytes":  6386
+                                                     }
+                    },
+    "supplements":  {
+                        "README.md":  {
+                                          "sha256":  "5158941b36237bd1345178ecee06d4a90b29a25f24637408fea330b8c3fd11b2",
+                                          "bytes":  648
+                                      },
+                        "PRUEFPROTOKOLL.md":  {
+                                                  "sha256":  "796353d96fb0a941f863d6cf496375341ba064465485bcdb6233e29bdd9999fa",
+                                                  "bytes":  1147
+                                              }
+                    },
+    "checks":  {
+                   "automated":  98,
+                   "browser":  "Sichtprüfung dieser Fassung offen.",
+                   "independentReview":  "Lesende Prüfung durchgeführt. Befund zur Statusmeldung korrigiert, siehe Prüfprotokoll."
+               }
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "version": "0008",
+  "capturedOn": "2026-12-01",
+  "purpose": "E-013 – Restaurantliste in der Anwendung",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "17b39bcbb8ab58e7cf09caf75eb4e56e5ede9d5aac4bbbdaf68bf1f61d9b597c",
+      "bytes": 8575
+    },
+    "VISION.md": {
+      "sha256": "283c285b6853b5dbe42b5c89d3d1f246a049d481d4f6920591775a2b1311cbed",
+      "bytes": 6252
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "f40605e8d0ece21c3800af496de5294dd3fd02702830620160726ab2291b91a5",
+      "bytes": 24210
+    },
+    "DESIGN.md": {
+      "sha256": "c28bce6318aa653d9979c95eb752d495ac1eb8bf461286a68df2e085cac20c49",
+      "bytes": 13463
+    },
+    "TECHNIK.md": {
+      "sha256": "f4c78bb450b3265e904c0a4e278626469505a0e154dff8e91b485e48a8d1670d",
+      "bytes": 18939
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "1cba1e8310a8f67c477136da35ddb20b7237cb5909fe874cb884cd5c014e732d",
+      "bytes": 10225
+    },
+    "REGELN.md": {
+      "sha256": "96d50ace61deeadedc0503d28215278493cb394f7eaceee7dcef240d33ce0b97",
+      "bytes": 5631
+    },
+    "VERLAUF.md": {
+      "sha256": "1ae371e92416a04f15a8bbbfbf7a04517353c322c2ecbfe4a6c727bd4c233470",
+      "bytes": 21702
+    }
+  },
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "fd46fd17da0a60b414464cea68b8b43d3ea7b294d9f70c4f78eab517830d5f76",
+    "bytes": 3785
+  },
+  "supplements": {
+    "README.md": {
+      "sha256": "e2b41468e591288f36196b2af47f5193074df9b13bd5fb64d998404afb3157d1",
+      "bytes": 546
+    },
+    "PRUEFPROTOKOLL.md": {
+      "sha256": "f1c447b572de62c6173d0d8340dfcb84f87fbdf8ea6c594ff32f2520be6d2a03",
+      "bytes": 648
+    }
+  },
+  "checks": {
+    "automated": 84,
+    "browser": "Für diese Fassung liegt kein erfolgreicher Browser- oder Live-Nachweis vor."
+  }
+}

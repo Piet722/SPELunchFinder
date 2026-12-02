@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "version": "0010",
+  "capturedOn": "2026-12-01",
+  "purpose": "E-017 – Verbindliche Projektregeln und unabhängige Prüfung",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "751761a3ce0e2feff6d5507117045137456fad7eaba4d8142d838b97c04a3071",
+      "bytes": 9717
+    },
+    "VISION.md": {
+      "sha256": "f3e592d60bb4437a13c0ea31b672accffab37922e3fd6d2aaf68a7f97cbbdbfe",
+      "bytes": 6707
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "98516a87a3ad08a0d9d915ddeceea82753536413abcbda13fb4b2193cbad2b8a",
+      "bytes": 25509
+    },
+    "DESIGN.md": {
+      "sha256": "70e44e69dcc1471c20e43b4ac14efed99484717f8a47fad8720343c4390472a8",
+      "bytes": 12602
+    },
+    "TECHNIK.md": {
+      "sha256": "6e88f29709e444fe267e42e13bbe6b92b8f67bc47f5a2f256f3b4f89ff9ff4a5",
+      "bytes": 20530
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "153716eff93fdfa9f0d3063cc94493c39957b4287cebf8a8206a4fe43c196e58",
+      "bytes": 11737
+    },
+    "REGELN.md": {
+      "sha256": "feeec52d7c7164b7116133f5dcf74d61737ee09c7f11f5bb4cc0328bdce1fb27",
+      "bytes": 8270
+    },
+    "VERLAUF.md": {
+      "sha256": "4d641e7d5ed76219ebcd18932416ae3e5e54bd28fabc6932a570e33680f55cfd",
+      "bytes": 24410
+    }
+  },
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "ae8cd99a08529c263363d659800b1e7606b6854d7410a58fc02f56fca493f5d8",
+    "bytes": 5694
+  },
+  "application": {
+    "anwendung/Lunchfinder starten.cmd": {
+      "sha256": "349cb5d472fda0b0e339e2882b053fd16f4c5d1bdb06ef62e0f703bc1ff5cf7b",
+      "bytes": 217
+    },
+    "anwendung/app.js": {
+      "sha256": "42ed4d0f34272532bc41bce153119e20983e0d64f4260f5fdd89a7478ab26b6d",
+      "bytes": 28301
+    },
+    "anwendung/config.js": {
+      "sha256": "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+      "bytes": 708
+    },
+    "anwendung/data.js": {
+      "sha256": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+      "bytes": 6063
+    },
+    "anwendung/domain.js": {
+      "sha256": "46d49ded878db343af9929d3b07d004a400b8478402656c660642dc1800121ca",
+      "bytes": 5922
+    },
+    "anwendung/failover-tests.mjs": {
+      "sha256": "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b",
+      "bytes": 4469
+    },
+    "anwendung/feature-tests.mjs": {
+      "sha256": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+      "bytes": 6598
+    },
+    "anwendung/index.html": {
+      "sha256": "d2cf06d733e12257a323b180aa834058f009a9c4e64ba61f6474c1540f96f2a8",
+      "bytes": 19284
+    },
+    "anwendung/live-tests.mjs": {
+      "sha256": "c659829dbe58578784cfbd476b5f3318d8ee529e1446d04c2a609f24885172d8",
+      "bytes": 17203
+    },
+    "anwendung/live-ui.js": {
+      "sha256": "28a5e773b47c362fe76bedeb9528980d9894b023fbdd045a317718e2e88dc39a",
+      "bytes": 7623
+    },
+    "anwendung/live.js": {
+      "sha256": "86c0f568350d1b7bbe2e61c255bd8dac3fe8028fcfc58cd7076c7f59e701990b",
+      "bytes": 9761
+    },
+    "anwendung/map-tests.mjs": {
+      "sha256": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+      "bytes": 4315
+    },
+    "anwendung/map.js": {
+      "sha256": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+      "bytes": 5070
+    },
+    "anwendung/package.json": {
+      "sha256": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+      "bytes": 302
+    },
+    "anwendung/server.mjs": {
+      "sha256": "e853c684d841660ea1ec70199f7d90f4c5f663e213f9a5c11b30ac24f4927d12",
+      "bytes": 1766
+    },
+    "anwendung/styles.css": {
+      "sha256": "1b20512fd3861c5c694a09e8961d62eb45e179860448496b73be8d5a1976350a",
+      "bytes": 44213
+    },
+    "anwendung/tests.mjs": {
+      "sha256": "57bae77acaaf8c9a1b3b97512b357499c43697069dd03fa1bf4971d05fe7824a",
+      "bytes": 5218
+    },
+    "anwendung/theme-tests.mjs": {
+      "sha256": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+      "bytes": 4358
+    },
+    "anwendung/theme.js": {
+      "sha256": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+      "bytes": 1695
+    }
+  },
+  "supplements": {
+    "README.md": {
+      "sha256": "304254e42c2e0f3471545c02cfec0b06e7cc8ae2f293fc22c6287d1b5e857160",
+      "bytes": 674
+    },
+    "PRUEFPROTOKOLL.md": {
+      "sha256": "37794998942b97839d373c336ce299057f1ec53d650e911f3d54317d4b70a841",
+      "bytes": 1952
+    }
+  },
+  "checks": {
+    "automated": null,
+    "independentReview": "Lesende Prüfung aller fünf Regeln durchgeführt. Kein blockierender Einwand für diesen Regel- und Archivauftrag."
+  }
+}

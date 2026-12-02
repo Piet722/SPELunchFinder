@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "version": "0004",
+  "capturedOn": "2026-12-01",
+  "purpose": "E-008/E-009 – HTTP-502-Fehler, fehlende Koordinaten und echte Restaurantsuche reparieren",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "e962ed52dec0e83add8e482c45c0b1a5e2afc908f3a96206a2b703767068e3b9",
+      "bytes": 6703
+    },
+    "VISION.md": {
+      "sha256": "0bb5110baa90654a3510cffbdd0833e2932a78a18f414c94f6030b203e155bd3",
+      "bytes": 5436
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "b30ce9e5a3e1c34112f1c790abe7e93e72db52aacaba7a6d15d9960261aaa604",
+      "bytes": 22639
+    },
+    "DESIGN.md": {
+      "sha256": "869b637f826795e26b355180a4c05b3bfcd2deb4e061e1f62a99e60f6f5b7478",
+      "bytes": 13032
+    },
+    "TECHNIK.md": {
+      "sha256": "dad2ca9876084e1774227228c4c09ed7e3ebb32bb36ec2c53581f106f388a80a",
+      "bytes": 17033
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "fe24861ce5ae30f55318d264dc4fed7ff78c59f95f2703cc84c25504fb99a694",
+      "bytes": 8550
+    },
+    "REGELN.md": {
+      "sha256": "8d44f9e71d3bc1d9271a01e43fcabb2f7aa80a7a7ef17293e1fcdb5e7ea355d9",
+      "bytes": 5121
+    },
+    "VERLAUF.md": {
+      "sha256": "cfb4419229fb79aaefb60334d8f75edf3ce2cee69edb098933d632c6dd9ae04b",
+      "bytes": 14837
+    }
+  },
+  "applicationBefore": {
+    "index.html": "8fc07563ee100606f12e97ec1a1a74be3529c1fa071cdf1a673ed8c10fb77e0f",
+    "styles.css": "40292233a872d2424b635435bb1ce232752740bb314128e6b6f5a70c23a8b6f0",
+    "data.js": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+    "domain.js": "247ea69673754e793c9d6c660b3f7558160e2036ff95b1997bbc0e8e2e267078",
+    "app.js": "917bfa507372ce8f0cf787edafa3c6f84b72ba57ebea82829916da157f682f32",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "map.js": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+    "config.js": "efc3070ffb2bb034aca5597af73d0f59883d26f7d6dba90adf9ef877afea7dfe",
+    "live.js": "f181bf53be78dbe5cd48aa3995c53a5a6b0b1f4c2cec70e54ac24da8ca6af8f5",
+    "live-ui.js": "58411034acc3cdf3105be1c5c656d546a9cdce67e98cb32ab798c8e371fc4b13",
+    "server.mjs": "e853c684d841660ea1ec70199f7d90f4c5f663e213f9a5c11b30ac24f4927d12",
+    "tests.mjs": "4ad0c809b3eaf72decb00248d123d3641cc6eb78208e74871613874804757894",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+    "feature-tests.mjs": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+    "live-tests.mjs": "6effb102124fd831bbae0ef5439e6167ae7b0161349f191c90b9871780ae64e9",
+    "map-tests.mjs": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+    "package.json": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a"
+  },
+  "applicationAfter": {
+    "index.html": "68e01c602653ac2f825556f8b26f0c84404106848d8c01eaf2ec687e21bc43cc",
+    "styles.css": "40292233a872d2424b635435bb1ce232752740bb314128e6b6f5a70c23a8b6f0",
+    "data.js": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+    "domain.js": "247ea69673754e793c9d6c660b3f7558160e2036ff95b1997bbc0e8e2e267078",
+    "app.js": "917bfa507372ce8f0cf787edafa3c6f84b72ba57ebea82829916da157f682f32",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "map.js": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+    "config.js": "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+    "live.js": "313721724208e6d345d99638b9e5b6dea44857ba64c2636efac6aef81e786470",
+    "live-ui.js": "738c3bd6515ac0b9747e7f9da71796031cfba88c168c905961043ea7cad61839",
+    "server.mjs": "e853c684d841660ea1ec70199f7d90f4c5f663e213f9a5c11b30ac24f4927d12",
+    "tests.mjs": "57bae77acaaf8c9a1b3b97512b357499c43697069dd03fa1bf4971d05fe7824a",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+    "feature-tests.mjs": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+    "live-tests.mjs": "bcf12a186130b162bdb11ebbb46c81c22581e927daa333ca711aa185b9041997",
+    "map-tests.mjs": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+    "package.json": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+    "failover-tests.mjs": "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b"
+  },
+  "tests": {
+    "passed": 83,
+    "base": 20,
+    "theme": 10,
+    "features": 15,
+    "liveSimulations": 23,
+    "mapSimulations": 6,
+    "failoverSimulations": 9
+  },
+  "visualBrowserCheck": "Partial real Edge desktop check: dark search panel, loading/error/success states and count; no full visual/mobile acceptance",
+  "liveProviderCheck": {
+    "provider": "ovp.dresel.systems",
+    "origin": "Hamburg/Zentrum (public default)",
+    "latitude": 53.5503,
+    "longitude": 10.0007,
+    "radiusKm": 5,
+    "loadedOsmEntries": 300,
+    "matchingResults": 300,
+    "partial": true,
+    "method": "Normal UI click in native Edge; no mock data"
+  },
+  "localHttpChecks": [
+    {
+      "path": "/",
+      "status": 200,
+      "bytes": 19156
+    },
+    {
+      "path": "/config.js",
+      "status": 200,
+      "bytes": 708
+    },
+    {
+      "path": "/live.js",
+      "status": 200,
+      "bytes": 9168
+    },
+    {
+      "path": "/live-ui.js",
+      "status": 200,
+      "bytes": 7354
+    }
+  ],
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "fd46fd17da0a60b414464cea68b8b43d3ea7b294d9f70c4f78eab517830d5f76"
+  },
+  "unchangedApplicationFiles": [
+    "styles.css",
+    "data.js",
+    "domain.js",
+    "app.js",
+    "theme.js",
+    "map.js",
+    "server.mjs",
+    "theme-tests.mjs",
+    "feature-tests.mjs",
+    "map-tests.mjs",
+    "package.json",
+    "AGENTS.md"
+  ],
+  "supplements": {
+    "README.md": {
+      "sha256": "8d520339dd75b9942ebe75b2d497d0446f1ca725597348e1cae296a862b9c0ea"
+    },
+    "TESTERGEBNISSE.json": {
+      "sha256": "1cbbb236652f0298f884e69edd13dd14b88f553a64650af1ba9af0ca124564aa"
+    },
+    "PRUEFPROTOKOLL.md": {
+      "sha256": "33d558bfef89c4b7d4a9cefa5e61e7dc3c2658da42f5e387042dee07d769ab5f"
+    }
+  },
+  "documentationValidation": {
+    "historicalArtifactsMatched": 24,
+    "historicalSupplementsMatched": 3,
+    "snapshotCopiesMatched": 8,
+    "internalFileLinks": 38,
+    "missingLinks": [],
+    "sourcesTotal": 9,
+    "originalSourcesPreserved": "E-001 bis E-007",
+    "historyPreserved": "H-001 bis H-006"
+  },
+  "currentIndexSha256": "6108c7d35c0c1c22c0bb0649d8a8253b76488dbf1b6d009349fe0d56b5381459",
+  "projectReadmeSha256": "2d228e31b4f20bc5c2343843d80ca783bf35c7f65e241aa3835d1c732828303d"
+}

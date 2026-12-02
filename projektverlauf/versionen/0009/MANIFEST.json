@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "version": "0009",
+  "capturedOn": "2026-12-01",
+  "purpose": "E-014 bis E-016 – Zwei Hauptbereiche und Ernährungsfilter",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "6a10bc87a13fed49ce7d2fa1c937a05933379cecea1e6006a569feeebb5bcbd7",
+      "bytes": 9242
+    },
+    "VISION.md": {
+      "sha256": "3f5fe73c2f765a52a1d352094be8daf68cfb49dec460188a7e6d3764ef5b77a9",
+      "bytes": 6707
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "deddff5e76bd2d1f1066812dc18dd6007bcca7bb8aa2fc74db3f5675a68e4237",
+      "bytes": 25329
+    },
+    "DESIGN.md": {
+      "sha256": "592c68b00a2fc64a04ff8fc336c25e1bb06be93bd2e823357a9de59f7ea76a52",
+      "bytes": 12602
+    },
+    "TECHNIK.md": {
+      "sha256": "d75571d08743af59b013c03344676b794f84cadc6a7e825412ea899d201c79b8",
+      "bytes": 19912
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "e1a492ab1625b98e30864d7111a3ad3701d261d5bf16b0c37b12c7b75e3c9035",
+      "bytes": 11040
+    },
+    "REGELN.md": {
+      "sha256": "816c7e01b7280e7bd539d4d360818460d1a82d39cc9cdb5cb9614dc70296b1d6",
+      "bytes": 5815
+    },
+    "VERLAUF.md": {
+      "sha256": "af2834f511d8870ce9a434374dea1e3c1cd509b90a3c62e9837203d4b2cfad9f",
+      "bytes": 23232
+    }
+  },
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "fd46fd17da0a60b414464cea68b8b43d3ea7b294d9f70c4f78eab517830d5f76",
+    "bytes": 3785
+  },
+  "supplements": {
+    "README.md": {
+      "sha256": "ffe85dab8dfccb66834e3b333d87b6fa914d13092431eea21abd049a039c299c",
+      "bytes": 541
+    },
+    "PRUEFPROTOKOLL.md": {
+      "sha256": "31080a1c220f8ec22eb0ecb63bedaaf22f5f4a20b127542bf0134c664a983de3",
+      "bytes": 877
+    }
+  },
+  "checks": {
+    "automated": 86,
+    "browser": "Zugriff nicht verfügbar. Headless-Edge scheitert am Grafikprozess. Visuelle Prüfung und Live-Abruf offen."
+  }
+}

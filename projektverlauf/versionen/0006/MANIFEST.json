@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "version": "0006",
+  "capturedOn": "2026-12-01",
+  "purpose": "E-011 – Google-Anbieterwechsel prüfen; Ausführungsvariante offen",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "8ecd7c34664b070fae21372dbe49ab98f5b163e9bfd1c7596a0d2f2362f1f784",
+      "bytes": 7530
+    },
+    "VISION.md": {
+      "sha256": "5ea6b8c7462c81e9b18220ba913a740c6d36f0513baacea83cb1d90397b242a3",
+      "bytes": 6103
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "dbbe9b48badc85ee7ebf1d18f72c0f1fd04c07a6b134c67a2535bd8e188f5382",
+      "bytes": 24340
+    },
+    "DESIGN.md": {
+      "sha256": "3a6e19fc70269b29b03ad9869834330886bd41798e0c0b081674028fd5723d42",
+      "bytes": 13462
+    },
+    "TECHNIK.md": {
+      "sha256": "9ff7d45b4d1a91e6f06a3c95e3ab3f33039fcbc2396638f4787c5c1f4d27c29e",
+      "bytes": 19753
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "ef2d72f4d0ad8f3b54b801ce7118d045f6b9ccb2e53d7adfaa2f6ae634c6798c",
+      "bytes": 9614
+    },
+    "REGELN.md": {
+      "sha256": "8d44f9e71d3bc1d9271a01e43fcabb2f7aa80a7a7ef17293e1fcdb5e7ea355d9",
+      "bytes": 5121
+    },
+    "VERLAUF.md": {
+      "sha256": "b0c959de3671a42bc1cf6d3df3739fcca8454f1f9245773ffca3cdc8affaf8ee",
+      "bytes": 18129
+    }
+  },
+  "applicationBefore": {
+    "index.html": "68e01c602653ac2f825556f8b26f0c84404106848d8c01eaf2ec687e21bc43cc",
+    "styles.css": "40292233a872d2424b635435bb1ce232752740bb314128e6b6f5a70c23a8b6f0",
+    "data.js": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+    "domain.js": "247ea69673754e793c9d6c660b3f7558160e2036ff95b1997bbc0e8e2e267078",
+    "app.js": "917bfa507372ce8f0cf787edafa3c6f84b72ba57ebea82829916da157f682f32",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "map.js": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+    "config.js": "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+    "live.js": "313721724208e6d345d99638b9e5b6dea44857ba64c2636efac6aef81e786470",
+    "live-ui.js": "738c3bd6515ac0b9747e7f9da71796031cfba88c168c905961043ea7cad61839",
+    "server.mjs": "e853c684d841660ea1ec70199f7d90f4c5f663e213f9a5c11b30ac24f4927d12",
+    "tests.mjs": "57bae77acaaf8c9a1b3b97512b357499c43697069dd03fa1bf4971d05fe7824a",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+    "feature-tests.mjs": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+    "live-tests.mjs": "bcf12a186130b162bdb11ebbb46c81c22581e927daa333ca711aa185b9041997",
+    "map-tests.mjs": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+    "package.json": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+    "failover-tests.mjs": "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b",
+    "Lunchfinder starten.cmd": "349cb5d472fda0b0e339e2882b053fd16f4c5d1bdb06ef62e0f703bc1ff5cf7b"
+  },
+  "applicationAfter": {
+    "index.html": "68e01c602653ac2f825556f8b26f0c84404106848d8c01eaf2ec687e21bc43cc",
+    "styles.css": "40292233a872d2424b635435bb1ce232752740bb314128e6b6f5a70c23a8b6f0",
+    "data.js": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+    "domain.js": "247ea69673754e793c9d6c660b3f7558160e2036ff95b1997bbc0e8e2e267078",
+    "app.js": "917bfa507372ce8f0cf787edafa3c6f84b72ba57ebea82829916da157f682f32",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "map.js": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+    "config.js": "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+    "live.js": "313721724208e6d345d99638b9e5b6dea44857ba64c2636efac6aef81e786470",
+    "live-ui.js": "738c3bd6515ac0b9747e7f9da71796031cfba88c168c905961043ea7cad61839",
+    "server.mjs": "e853c684d841660ea1ec70199f7d90f4c5f663e213f9a5c11b30ac24f4927d12",
+    "tests.mjs": "57bae77acaaf8c9a1b3b97512b357499c43697069dd03fa1bf4971d05fe7824a",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+    "feature-tests.mjs": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+    "live-tests.mjs": "bcf12a186130b162bdb11ebbb46c81c22581e927daa333ca711aa185b9041997",
+    "map-tests.mjs": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+    "package.json": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+    "failover-tests.mjs": "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b",
+    "Lunchfinder starten.cmd": "349cb5d472fda0b0e339e2882b053fd16f4c5d1bdb06ef62e0f703bc1ff5cf7b"
+  },
+  "unchangedApplicationFiles": [
+    "index.html",
+    "styles.css",
+    "data.js",
+    "domain.js",
+    "app.js",
+    "theme.js",
+    "map.js",
+    "config.js",
+    "live.js",
+    "live-ui.js",
+    "server.mjs",
+    "tests.mjs",
+    "theme-tests.mjs",
+    "feature-tests.mjs",
+    "live-tests.mjs",
+    "map-tests.mjs",
+    "package.json",
+    "failover-tests.mjs",
+    "Lunchfinder starten.cmd"
+  ],
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "fd46fd17da0a60b414464cea68b8b43d3ea7b294d9f70c4f78eab517830d5f76"
+  },
+  "supplements": {
+    "README.md": {
+      "sha256": "b1aa6230b973ccb561a6f858947ba13846c64138179905a3d7b4f13ee2764dcc"
+    },
+    "PRUEFPROTOKOLL.md": {
+      "sha256": "d890f676214ac4b86f01d033dc978aa325bf5ac6229f11f059f4df12ef7923fc"
+    }
+  },
+  "validation": {
+    "sourcesTotal": 11,
+    "historicalArtifactsMatched": 40,
+    "snapshotCopiesMatched": 8,
+    "internalFileLinks": 40,
+    "missingLinks": 0,
+    "tests": "Not run: documentation only",
+    "liveCheck": "Not performed",
+    "pending": "User selection: internal Google API integration with access/billing or external Maps search"
+  }
+}

@@ -1,0 +1,33 @@
+# Arbeitsanweisungen für SPE Lunchfinder
+
+Diese Datei gilt für das Projekt spe-lunchfinder. Grundlage sind die Nutzeranweisungen E-002 und E-004, vollständig gespeichert in projektverlauf/IDEEN.md.
+
+## Quellen und Freigaben
+
+- Vor projektbezogenen Änderungen projektverlauf/README.md und REGELN.md lesen. Danach die betroffenen Bereiche von SPEZIFIKATION.md sowie ENTSCHEIDUNGEN.md und den letzten Verlaufseintrag prüfen.
+- Keine zusätzlichen Produktfunktionen eigenständig ergänzen. Ein konkreter ausdrücklicher Nutzerauftrag autorisiert seinen Umfang; dafür nicht nochmals um dieselbe Freigabe bitten. Ideen mit offenen Alternativen sind keine pauschale Umsetzungsfreigabe.
+- Vorhandene Elemente, Inhalte und Nutzernotizen außerhalb des beauftragten Umfangs erhalten. Designaufträge nicht als Erlaubnis zur Änderung der Suchlogik oder Restaurantdaten auslegen.
+- Keine Restaurantangaben erfinden; aktive Filter nicht stillschweigend lockern. Bekannte Abweichungen dokumentieren und ihre Behebung im passenden Änderungsauftrag klären.
+
+## Vollständige Dokumente fortlaufend pflegen
+
+Der Nutzer hat ausdrücklich verlangt, Ideen, Vision und sämtliche Spezifikationen als vollständige Dateien im Projektverlauf abzulegen und bei Änderungen mitzuführen. Die Dokumentationspflege ist dauerhaft autorisiert; dafür keine erneute Freigabe pro Bearbeitung verlangen.
+
+1. Neue relevante Nutzerbeiträge mit einer fortlaufenden E-ID vollständig in projektverlauf/IDEEN.md anhängen. Alte Originalbeiträge nicht umschreiben. Bekannte Erfassungsdaten verwenden; fehlende frühere Zeitstempel nicht erfinden.
+2. Die betroffenen aktuellen Artefakte vollständig aktualisieren: VISION.md, SPEZIFIKATION.md, DESIGN.md, TECHNIK.md, ENTSCHEIDUNGEN.md und REGELN.md. Kein bloßer Chatabriss und kein alleiniger Verweis auf eine alte Unterhaltung.
+3. Wünsche, eigene Ausarbeitungen, offene Entscheidungen, ausdrückliche Aufträge und tatsächlich implementiertes Verhalten getrennt halten. Keine nachträgliche Freigabe behaupten.
+4. In VERLAUF.md einen neuen H-Eintrag mit Quelle/Auftrag, Datum, Umfang, betroffenen Dateien, Ergebnis und tatsächlich durchgeführten Prüfungen anhängen. Korrekturen früherer Aussagen als neuen Eintrag führen.
+5. Nach einer inhaltlichen Artefaktrevision den nächsten freien Ordner projektverlauf/versionen/NNNN/ anlegen. Alle acht aktuellen Fachartefakte vollständig kopieren; Index, Manifest mit SHA-256 und Prüfprotokoll ergänzen. Frühere Versionsordner niemals überschreiben. AGENTS.md als AGENTS-projekt.txt mit ablegen, damit auch die damaligen Pflegevorgaben rekonstruierbar bleiben.
+6. Den Index projektverlauf/README.md auf den neuen Stand aktualisieren. Die Projekt-README bleibt Einstieg für Startbefehle und die vollständige Dokumentation.
+7. Vor Abschluss interne Verweise, Quellenvollständigkeit und Übereinstimmung von aktuellen Artefakten und Snapshot prüfen. Bei einem reinen Dokumentationsauftrag Anwendungsdateien unverändert lassen und dies kontrollieren. Für reine Dokumentation keine unnötigen App-Testläufe erfinden.
+
+## Verbindliche Unterscheidungen
+
+- Dokumentierter Wunsch ist nicht automatisch vorhandene Funktion.
+- Beispieldaten sind keine echten Restaurantinformationen.
+- Luftlinie ist keine Fahrstrecke oder Fahrzeit.
+- Reservierungsart, Auslastung, historische Rezension und freie Tische sind verschiedene Aussagen.
+- Lokale Browsernotiz ist keine verifizierte oder teamweit geteilte SPE-Empfehlung.
+- Logiktests und DOM-Simulationen sind keine visuelle Prüfung in einem echten Browser.
+
+Diese Vorgaben betreffen die Projektarbeit. Sie versprechen keine Hintergrundüberwachung externer Dateien. Der separate Weihnachtsfeier-Prototyp im übergeordneten Ordner gehört nicht zu diesem Projekt.

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "version": "0002",
+  "capturedOn": "2026-12-01",
+  "purpose": "Vollständiger Artefaktstand zum Redesign mit Hell-/Dunkelmodus, Quelle E-005",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "10c51753e58e493f445a0acb88cd83235053cf7816a8b50eaacd1eabe71912da",
+      "bytes": 5082
+    },
+    "VISION.md": {
+      "sha256": "ae7e0c3098914627dda3d3a1df285a3b2a66d4be7ec0e61cc81105d567c2b3a0",
+      "bytes": 4640
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "1fa9f6a3cb1bc6a157f94a309f0d06364cf66b65ca04f30b566c0a6d989a1f4e",
+      "bytes": 22877
+    },
+    "DESIGN.md": {
+      "sha256": "6d0e822c06f59017046896256990d729302f20f0d6db1bc5860a010a474189b9",
+      "bytes": 9795
+    },
+    "TECHNIK.md": {
+      "sha256": "49da3e52e90c27a58f545f1a2b0929b206a3ee866165d4136cea44cf54b5824e",
+      "bytes": 12666
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "691d7ea9c4a7eae9f2433511dd673628701ee37f24fa5c3aab4aa79b57c63768",
+      "bytes": 5723
+    },
+    "REGELN.md": {
+      "sha256": "8d44f9e71d3bc1d9271a01e43fcabb2f7aa80a7a7ef17293e1fcdb5e7ea355d9",
+      "bytes": 5121
+    },
+    "VERLAUF.md": {
+      "sha256": "e6c5018dcc9994e5f0e1bc5525c1dcab7ef4647a592ae3c5f76f66852815ba98",
+      "bytes": 6918
+    }
+  },
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "fd46fd17da0a60b414464cea68b8b43d3ea7b294d9f70c4f78eab517830d5f76"
+  },
+  "applicationBaseline": {
+    "index.html": "973abdf8a0be1f81863004d0312fb5a753d9354301c6e3527c1b12f9f079f90f",
+    "styles.css": "f1dd0144085597ee796bcb2662af8b3be94dc98da9a5cc74d674ddd0b21f36cf",
+    "app.js": "082b262ce2582e75522cab707d8eebfbce652460b75ef0d10b74cd7ad79da130",
+    "domain.js": "9234ea0ba73e9606994ff08ad277ed063fb85ccbf1347a7647e2284b9f747887",
+    "data.js": "4aa9a17012aa05e4bd73502a6b8b6a1edb256183eb07ee9c4669f0046a78122f",
+    "server.mjs": "4d9d587d925caee862f747bd1e9f785518f4656dd23954d72d2bbd7f6ae8f070",
+    "tests.mjs": "517a069e42ad2b3894624311c2810627af975e9e6ba9a6413dbc0c843b91b523",
+    "package.json": "d09ce9bf25db112d425fea6fc7bfa8a2784920bf1eb2c8f7ad4b4fef2aa51a65",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114"
+  },
+  "unchangedApplicationFiles": [
+    "app.js",
+    "domain.js",
+    "data.js"
+  ],
+  "tests": {
+    "passed": 30,
+    "existing": 20,
+    "themeSimulations": 10
+  },
+  "contrast": {
+    "checkedPairs": 40,
+    "minimum": 4.73,
+    "fullAccessibilityAudit": false
+  },
+  "visualBrowserCheck": "not completed"
+}

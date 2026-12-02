@@ -1,0 +1,17 @@
+# SPE Lunchfinder – Vollstand 0014
+
+Stand 2026-12-02. Farbkombination mit Nachtblau, Creme, Bernstein und Salbei. Das Archiv enthält die Anwendungs-, Konfigurations-, Start- und Prüfdateien.
+
+- [Ideen und Originalaufträge](IDEEN.md)
+- [Vision](VISION.md)
+- [Spezifikation](SPEZIFIKATION.md)
+- [Design](DESIGN.md)
+- [Technik](TECHNIK.md)
+- [Entscheidungen](ENTSCHEIDUNGEN.md)
+- [Regeln](REGELN.md)
+- [Verlauf](VERLAUF.md)
+- [Projektanweisung](AGENTS-projekt.txt)
+- [Prüfprotokoll](PRUEFPROTOKOLL.md)
+- [SHA-256-Manifest](MANIFEST.json)
+- [Anwendungsstand](anwendung/index.html)
+- [Aktueller Projektindex](../../README.md)

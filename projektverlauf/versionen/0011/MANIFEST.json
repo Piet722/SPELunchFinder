@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 1,
+  "version": "0011",
+  "capturedOn": "2026-12-01",
+  "purpose": "E-018 – Tablett-Tour",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "f10626a6ae0eb2a74621942cfe9c2c9eb9cff9f2533f80789fd1df17bbf9e802",
+      "bytes": 9864
+    },
+    "VISION.md": {
+      "sha256": "7ee693ec2add94cb90a9c89bd57384efe865ec124f5bc7c5991501792059af1d",
+      "bytes": 6949
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "c75285e3c77349966bb17da0a08aa799e7563aa084fa5cc41d872d13f393a757",
+      "bytes": 26432
+    },
+    "DESIGN.md": {
+      "sha256": "e3047e2533a7ece97f51f9c7df466576071848e2079a71380aff36c1c5082312",
+      "bytes": 13131
+    },
+    "TECHNIK.md": {
+      "sha256": "9fda1e9ff345f1930a21145ee64cb5e733dc873480159160594def09a706800e",
+      "bytes": 21253
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "a6f29d2a2b177fe390b322182b44cd7543823bd92e7aad225d7887d974848895",
+      "bytes": 12198
+    },
+    "REGELN.md": {
+      "sha256": "cb6f27b7b65786af0f0ce2d816deddedbabe89a234dd91f69c6a99b3d63147b6",
+      "bytes": 8436
+    },
+    "VERLAUF.md": {
+      "sha256": "f1776e674dbfa46a83e421bd4e6341617d3cbec162ff705f33670200c9ba8b3c",
+      "bytes": 25431
+    }
+  },
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "ae8cd99a08529c263363d659800b1e7606b6854d7410a58fc02f56fca493f5d8",
+    "bytes": 5694
+  },
+  "application": {
+    "anwendung/Lunchfinder starten.cmd": {
+      "sha256": "349cb5d472fda0b0e339e2882b053fd16f4c5d1bdb06ef62e0f703bc1ff5cf7b",
+      "bytes": 217
+    },
+    "anwendung/app.js": {
+      "sha256": "42ed4d0f34272532bc41bce153119e20983e0d64f4260f5fdd89a7478ab26b6d",
+      "bytes": 28301
+    },
+    "anwendung/config.js": {
+      "sha256": "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+      "bytes": 708
+    },
+    "anwendung/data.js": {
+      "sha256": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+      "bytes": 6063
+    },
+    "anwendung/domain.js": {
+      "sha256": "46d49ded878db343af9929d3b07d004a400b8478402656c660642dc1800121ca",
+      "bytes": 5922
+    },
+    "anwendung/failover-tests.mjs": {
+      "sha256": "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b",
+      "bytes": 4469
+    },
+    "anwendung/feature-tests.mjs": {
+      "sha256": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+      "bytes": 6598
+    },
+    "anwendung/game-tests.mjs": {
+      "sha256": "246e46f6d706b9ba8e94d59c63c8dcc8b993d34ace2383f953eb5ca558b5cde3",
+      "bytes": 5815
+    },
+    "anwendung/game.js": {
+      "sha256": "edeaef487d9a0be044c46be93509977bc2a833af80c74cc884107eea76dbe2c1",
+      "bytes": 7768
+    },
+    "anwendung/index.html": {
+      "sha256": "e8e2a2005f9b4ddd1790430dbe490b28c6ddcccf9eb1a0c39a68042f86f8d814",
+      "bytes": 21235
+    },
+    "anwendung/live-tests.mjs": {
+      "sha256": "c659829dbe58578784cfbd476b5f3318d8ee529e1446d04c2a609f24885172d8",
+      "bytes": 17203
+    },
+    "anwendung/live-ui.js": {
+      "sha256": "28a5e773b47c362fe76bedeb9528980d9894b023fbdd045a317718e2e88dc39a",
+      "bytes": 7623
+    },
+    "anwendung/live.js": {
+      "sha256": "86c0f568350d1b7bbe2e61c255bd8dac3fe8028fcfc58cd7076c7f59e701990b",
+      "bytes": 9761
+    },
+    "anwendung/map-tests.mjs": {
+      "sha256": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+      "bytes": 4315
+    },
+    "anwendung/map.js": {
+      "sha256": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+      "bytes": 5070
+    },
+    "anwendung/package.json": {
+      "sha256": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+      "bytes": 302
+    },
+    "anwendung/server.mjs": {
+      "sha256": "7ef81c8b82636455846b3e29c97cbef19695492edc0ebd8670c2b2bfc9ac2b51",
+      "bytes": 1789
+    },
+    "anwendung/styles.css": {
+      "sha256": "fbf2f8f06e3772be1b7e067b85bc2b473132415694490da234a14700220fbf39",
+      "bytes": 46028
+    },
+    "anwendung/tests.mjs": {
+      "sha256": "789b140d2ae3ecac75cc5d194816ab4e82127bef89f668ca6210125bee17b885",
+      "bytes": 5289
+    },
+    "anwendung/theme-tests.mjs": {
+      "sha256": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+      "bytes": 4358
+    },
+    "anwendung/theme.js": {
+      "sha256": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+      "bytes": 1695
+    }
+  },
+  "supplements": {
+    "README.md": {
+      "sha256": "0d8b1ea013c7ff3cff99543751556deebe952391487ca542cb811fd86927f8a5",
+      "bytes": 646
+    },
+    "PRUEFPROTOKOLL.md": {
+      "sha256": "f4a51dc51d67a8166e8335edc9b95807cf0ed6536065745fb11223834a96d49a",
+      "bytes": 1573
+    }
+  },
+  "checks": {
+    "automated": 91,
+    "browser": "Browserzugriff nicht verfügbar.",
+    "independentReview": "Unabhängige Regelprüfung durchgeführt. Details im Prüfprotokoll."
+  }
+}

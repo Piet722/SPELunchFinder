@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "version": "0007",
+  "capturedOn": "2026-12-01",
+  "purpose": "E-011/E-012 – Google Maps als API-kostenfreie Hauptsuche",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "e8c69353b89325fb86eeca25641daec341b2c85a83079b4a9743517b0b52bf51",
+      "bytes": 8113
+    },
+    "VISION.md": {
+      "sha256": "77a058d5dfd443eacea9442b39b81ab45e9860625f0027fdbca8f7e8842773c1",
+      "bytes": 6343
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "83f6bb2b2958ec041bfa0d22c81af97a9850852e8310c61c47615aa7f4f6c231",
+      "bytes": 24555
+    },
+    "DESIGN.md": {
+      "sha256": "c5b051a2454a35cb4ba5cda74b642d803f7149a6fa07f89b5cc443f962cedc13",
+      "bytes": 14306
+    },
+    "TECHNIK.md": {
+      "sha256": "ecf8b752e66b7939279109fa67f51632ea0ba28a478bd0a7a2ad48354d5892e9",
+      "bytes": 20268
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "7130b3696130b9f46cbbf02daa9e7ac9d08641f947749ac997d3040175ec041c",
+      "bytes": 9945
+    },
+    "REGELN.md": {
+      "sha256": "804c172ea9927348c3cd6ce292e071a28853dfa20f3207ac9da6c18fd4c93d81",
+      "bytes": 5589
+    },
+    "VERLAUF.md": {
+      "sha256": "d7e8199042a88291db6e2fffede31a833be53f1e7eec7ebcc3d2829e333a2960",
+      "bytes": 20599
+    }
+  },
+  "applicationBefore": {
+    "index.html": "68e01c602653ac2f825556f8b26f0c84404106848d8c01eaf2ec687e21bc43cc",
+    "styles.css": "40292233a872d2424b635435bb1ce232752740bb314128e6b6f5a70c23a8b6f0",
+    "data.js": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+    "domain.js": "247ea69673754e793c9d6c660b3f7558160e2036ff95b1997bbc0e8e2e267078",
+    "app.js": "917bfa507372ce8f0cf787edafa3c6f84b72ba57ebea82829916da157f682f32",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "map.js": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+    "config.js": "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+    "live.js": "313721724208e6d345d99638b9e5b6dea44857ba64c2636efac6aef81e786470",
+    "live-ui.js": "738c3bd6515ac0b9747e7f9da71796031cfba88c168c905961043ea7cad61839",
+    "server.mjs": "e853c684d841660ea1ec70199f7d90f4c5f663e213f9a5c11b30ac24f4927d12",
+    "tests.mjs": "57bae77acaaf8c9a1b3b97512b357499c43697069dd03fa1bf4971d05fe7824a",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+    "feature-tests.mjs": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+    "live-tests.mjs": "bcf12a186130b162bdb11ebbb46c81c22581e927daa333ca711aa185b9041997",
+    "map-tests.mjs": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+    "package.json": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+    "failover-tests.mjs": "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b",
+    "Lunchfinder starten.cmd": "349cb5d472fda0b0e339e2882b053fd16f4c5d1bdb06ef62e0f703bc1ff5cf7b"
+  },
+  "applicationAfter": {
+    "index.html": "ff7b8abc520fead5686aa2efd39c33917adeffb8d4afa7e7b112225001aa50c0",
+    "styles.css": "6e2b923144379149fc0bd78e705d7d45f6ef46326527492855eda9d1f1ba4828",
+    "data.js": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+    "domain.js": "247ea69673754e793c9d6c660b3f7558160e2036ff95b1997bbc0e8e2e267078",
+    "app.js": "917bfa507372ce8f0cf787edafa3c6f84b72ba57ebea82829916da157f682f32",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "map.js": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+    "config.js": "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+    "live.js": "313721724208e6d345d99638b9e5b6dea44857ba64c2636efac6aef81e786470",
+    "live-ui.js": "738c3bd6515ac0b9747e7f9da71796031cfba88c168c905961043ea7cad61839",
+    "server.mjs": "e853c684d841660ea1ec70199f7d90f4c5f663e213f9a5c11b30ac24f4927d12",
+    "tests.mjs": "57bae77acaaf8c9a1b3b97512b357499c43697069dd03fa1bf4971d05fe7824a",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+    "feature-tests.mjs": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+    "live-tests.mjs": "bcf12a186130b162bdb11ebbb46c81c22581e927daa333ca711aa185b9041997",
+    "map-tests.mjs": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+    "package.json": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+    "failover-tests.mjs": "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b",
+    "Lunchfinder starten.cmd": "349cb5d472fda0b0e339e2882b053fd16f4c5d1bdb06ef62e0f703bc1ff5cf7b"
+  },
+  "changedApplicationFiles": [
+    "index.html",
+    "styles.css"
+  ],
+  "unchangedApplicationFiles": [
+    "data.js",
+    "domain.js",
+    "app.js",
+    "theme.js",
+    "map.js",
+    "config.js",
+    "live.js",
+    "live-ui.js",
+    "server.mjs",
+    "tests.mjs",
+    "theme-tests.mjs",
+    "feature-tests.mjs",
+    "live-tests.mjs",
+    "map-tests.mjs",
+    "package.json",
+    "failover-tests.mjs",
+    "Lunchfinder starten.cmd"
+  ],
+  "tests": {
+    "passed": 83,
+    "base": 20,
+    "theme": 10,
+    "features": 15,
+    "liveSimulations": 23,
+    "mapSimulations": 6,
+    "failoverSimulations": 9
+  },
+  "browserCheck": {
+    "browser": "Microsoft Edge",
+    "origin": "Local index.html file",
+    "query": "Restaurants in Hamburg",
+    "observed": "Native form opened new tab with Google Maps restaurant results",
+    "theme": "dark",
+    "window": "1520x904",
+    "mobile": "not tested",
+    "javascriptDisabled": "not separately tested"
+  },
+  "costControl": {
+    "paidApi": false,
+    "billingActivated": false,
+    "keyRequired": false,
+    "implementation": "Native Maps URL GET form",
+    "rule": "G-06, source E-012"
+  },
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "fd46fd17da0a60b414464cea68b8b43d3ea7b294d9f70c4f78eab517830d5f76"
+  },
+  "supplements": {
+    "README.md": {
+      "sha256": "14eec63039d7404546577d47b8e3f156154b43ef1c4e2e62e783d3005e395d51"
+    },
+    "PRUEFPROTOKOLL.md": {
+      "sha256": "0d140ebf7c746662d39c1b235e784f182f0b58cd8411342b1f4e055a281696fe"
+    },
+    "TESTERGEBNISSE.json": {
+      "sha256": "1cbbb236652f0298f884e69edd13dd14b88f553a64650af1ba9af0ca124564aa"
+    }
+  },
+  "documentationValidation": {
+    "sourcesTotal": 12,
+    "originalSourcesPreserved": "E-001 bis E-011",
+    "historyPreserved": "H-001 bis H-009",
+    "historicalArtifactsMatched": 48,
+    "snapshotCopiesMatched": 8,
+    "internalFileLinks": 42,
+    "missingLinks": 0
+  }
+}

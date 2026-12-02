@@ -1,0 +1,30 @@
+/* Alle Restaurants, Personen, Bewertungen und Fahrzeiten sind fiktive Beispieldaten. */
+globalThis.SPEDemoData = {
+  locations: [
+    {id:'zentrum',label:'20095 Hamburg · Zentrum',query:['20095','20095 Hamburg','Hamburg','Hamburg Zentrum'],lat:53.5503,lon:10.0007},
+    {id:'hafencity',label:'20457 Hamburg · HafenCity',query:['20457','20457 Hamburg','HafenCity','Hamburg HafenCity'],lat:53.5418,lon:10.0025},
+    {id:'hauptbahnhof',label:'Hamburg Hauptbahnhof',query:['Hauptbahnhof','Hamburg Hauptbahnhof','Hachmannplatz Hamburg'],lat:53.5528,lon:10.0067},
+    {id:'altona',label:'22765 Hamburg · Altona',query:['22765','22765 Hamburg','Altona','Hamburg Altona'],lat:53.5525,lon:9.9359}
+  ],
+  restaurants: [
+    {id:'piazza',name:'Piazza Nord',cuisine:'Italienisch',tags:['italian','vegetarian'],art:'pizza',address:'Beispielgasse 12 · Hamburg',lat:53.5468,lon:10.0084,price:{from:14,to:22},rating:{value:4.6,count:218,source:'Beispielbewertungen'},sources:['spe','internet'],parking:{label:'Parkplatz hinter dem Haus',detail:'Zufahrt neben dem Restaurant; Angabe aus einem Kollegentipp.'},reservation:{mode:'phone',label:'Telefonisch reservierbar',phone:null,url:null},notes:[{author:'Lena',text:'Gute Pizza, großer Parkplatz hinterm Haus. Perfekt nach einem Termin.'},{author:'Jonas',text:'Die vegetarische Pizza ist richtig gut.'}],demoMinutes:{zentrum:8,hafencity:7,hauptbahnhof:10,altona:22},isDemo:true},
+    {id:'bunwerk',name:'Bunwerk',cuisine:'Burger',tags:['burger','vegetarian'],art:'burger',address:'Musterallee 8 · Hamburg',lat:53.5626,lon:10.0187,price:{from:12,to:19},rating:{value:4.4,count:486,source:'Beispielbewertungen'},sources:['spe','internet'],parking:{label:'Eigener Parkplatz',detail:'Parkplätze direkt am Haus; Beispielangabe.'},reservation:{mode:'walkin',label:'Ohne Reservierung',phone:null,url:null},notes:[{author:'Tim',text:'Unkompliziert und schnell. Der Veggie-Burger lohnt sich auch.'}],demoMinutes:{zentrum:12,hafencity:17,hauptbahnhof:11,altona:25},isDemo:true},
+    {id:'miso',name:'Miso & Mehr',cuisine:'Asiatisch',tags:['asian','vegetarian'],art:'bowl',address:'Beispielstraße 24 · Hamburg',lat:53.5552,lon:9.9926,price:{from:13,to:21},rating:{value:4.7,count:143,source:'Beispielbewertungen'},sources:['internet'],parking:{label:'Parkhaus in der Nähe',detail:'Parkhaus in etwa 300 m; Beispielangabe.'},reservation:{mode:'online',label:'Online reservierbar',phone:null,url:null},notes:[],demoMinutes:{zentrum:9,hafencity:12,hauptbahnhof:12,altona:16},isDemo:true},
+    {id:'gruenzeug',name:'Grünzeug',cuisine:'Vegetarisch & vegan',tags:['vegetarian','vegan'],art:'salad',address:'Musterhof 3 · Hamburg',lat:53.5673,lon:9.9814,price:{from:14,to:24},rating:{value:4.8,count:67,source:'Beispielbewertungen'},sources:['spe'],parking:{label:'Straßenparkplätze',detail:'Wenige Plätze im Viertel; mittags mehr Zeit einplanen.'},reservation:{mode:'phone',label:'Telefonisch reservierbar',phone:null,url:null},notes:[{author:'Mara',text:'Kleiner Laden, mittags besser reservieren. Die Tagesgerichte sind ein Geheimtipp.'}],demoMinutes:{zentrum:15,hafencity:19,hauptbahnhof:18,altona:14},isDemo:true},
+    {id:'hafentisch',name:'Hafentisch',cuisine:'Regional',tags:['regional'],art:'plate',address:'Beispielkai 7 · Hamburg',lat:53.5385,lon:9.9755,price:{from:18,to:32},rating:{value:4.3,count:372,source:'Beispielbewertungen'},sources:['spe','internet'],parking:{label:'Parken noch nicht bekannt',detail:null},reservation:{mode:'online',label:'Online reservierbar',phone:null,url:null},notes:[{author:'Alex',text:'Gut für ein gemeinsames Essen nach dem Kundentermin. Ruhige Ecke im hinteren Bereich.'}],demoMinutes:{zentrum:18,hafencity:13,hauptbahnhof:22,altona:20},isDemo:true},
+    {id:'falafel',name:'Falafelpunkt',cuisine:'Orientalisch',tags:['oriental','vegetarian'],art:'wrap',address:'Musterplatz 5 · Hamburg',lat:53.5491,lon:10.0172,price:{from:8,to:13},rating:null,sources:['internet'],parking:{label:'Straßenparkplätze',detail:'Keine Angaben zur Zahl freier Parkplätze.'},reservation:{mode:'walkin',label:'Ohne Reservierung',phone:null,url:null},notes:[],demoMinutes:{zentrum:6,hafencity:9,hauptbahnhof:5,altona:24},isDemo:true}
+  ]
+};
+
+/* Ergänzte, ebenfalls rein fiktive Merkmale für die neuen Filter. Keine echten Speisekarten oder Rezensionen. */
+(() => {
+ const details={
+  piazza:{dishes:[{name:'Pizza Margherita',hearty:true},{name:'Vegetarische Pizza',hearty:true},{name:'Tomatensalat',hearty:false}],service:['sitdown'],demoWalkingMinutes:{zentrum:12,hafencity:11,hauptbahnhof:13,altona:80}},
+  bunwerk:{dishes:[{name:'Cheeseburger',hearty:true},{name:'Veggie Burger',hearty:true},{name:'Pommes',hearty:true}],service:['quick','sitdown'],demoWalkingMinutes:{zentrum:25,hafencity:38,hauptbahnhof:19,altona:95}},
+  miso:{dishes:[{name:'Miso Ramen',hearty:true},{name:'Gemüse Reis Bowl',hearty:false}],service:['sitdown'],demoWalkingMinutes:{zentrum:13,hafencity:23,hauptbahnhof:16,altona:63},localTip:{title:'Lokaler Redaktionstipp (fiktives Beispiel)',text:'Eine kleine Adresse für Ramen abseits der großen Einkaufsstraßen.',url:null}},
+  gruenzeug:{dishes:[{name:'Linsensalat',hearty:false},{name:'Gemüse Bowl',hearty:false}],service:['sitdown'],demoWalkingMinutes:{zentrum:32,hafencity:43,hauptbahnhof:34,altona:59},tableExperience:{text:'Kleiner Laden, mittags besser reservieren.',source:'Mara · SPE-Beispieltipp'}},
+  hafentisch:{dishes:[{name:'Schnitzel mit Bratkartoffeln',hearty:true},{name:'Fisch mit Kartoffeln',hearty:true}],service:['sitdown'],demoWalkingMinutes:{zentrum:29,hafencity:24,hauptbahnhof:37,altona:54}},
+  falafel:{dishes:[{name:'Falafel Wrap',hearty:true},{name:'Taboulé Salat',hearty:false}],service:['quick'],demoWalkingMinutes:{zentrum:17,hafencity:21,hauptbahnhof:11,altona:91},localTip:{title:'Vierteltipp (fiktives Beispiel)',text:'Ein kleiner Imbiss für eine unkomplizierte Essenspause.',url:null}}
+ };
+ for(const item of globalThis.SPEDemoData.restaurants){Object.assign(item,details[item.id]);if(item.localTip)item.sources.push('local');}
+})();

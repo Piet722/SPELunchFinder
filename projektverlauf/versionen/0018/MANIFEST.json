@@ -1,0 +1,166 @@
+{
+    "schemaVersion":  1,
+    "version":  "0018",
+    "capturedOn":  "2026-12-02",
+    "purpose":  "E-025 – Illustrierte und animierte Spieleseite",
+    "artifacts":  {
+                      "IDEEN.md":  {
+                                       "sha256":  "e58609e5dfcadc2c91186f09a677e5f60a3c0d5b6c2d5555fafbff23dd96dff7",
+                                       "bytes":  11073
+                                   },
+                      "VISION.md":  {
+                                        "sha256":  "4e1ab11e2caad78fa5fe85ae6e6124b8489702b6acd89bb69843e46f315456c0",
+                                        "bytes":  7673
+                                    },
+                      "SPEZIFIKATION.md":  {
+                                               "sha256":  "d33a73e86e957746d1594d316484614ee70690d932b9218eff3f7945dc103cc9",
+                                               "bytes":  28967
+                                           },
+                      "DESIGN.md":  {
+                                        "sha256":  "429cd4cbaa6b71a9f13654f2b22032679b11223e4696286baeb63e83a9023e45",
+                                        "bytes":  15106
+                                    },
+                      "TECHNIK.md":  {
+                                         "sha256":  "a9533263c4ca885ef8267bd88154664d5e5433a113bac3367bbaa5b9d4d5e52f",
+                                         "bytes":  23219
+                                     },
+                      "ENTSCHEIDUNGEN.md":  {
+                                                "sha256":  "673a4148df80a094a029bc2467ff6ecfcc3025285b563187c449dbc7bee43d82",
+                                                "bytes":  14534
+                                            },
+                      "REGELN.md":  {
+                                        "sha256":  "46e54a173ef02ef89f7596d7d59c535075661a0f64d735d2f40f6f1055956183",
+                                        "bytes":  8790
+                                    },
+                      "VERLAUF.md":  {
+                                         "sha256":  "06d0e38264da30b126cb7601233268bf8474243b3b57417379dcf3dc11654b1b",
+                                         "bytes":  30504
+                                     }
+                  },
+    "projectInstructions":  {
+                                "file":  "AGENTS-projekt.txt",
+                                "sha256":  "ae8cd99a08529c263363d659800b1e7606b6854d7410a58fc02f56fca493f5d8",
+                                "bytes":  5694
+                            },
+    "application":  {
+                        "anwendung/Lunchfinder starten.cmd":  {
+                                                                  "sha256":  "349cb5d472fda0b0e339e2882b053fd16f4c5d1bdb06ef62e0f703bc1ff5cf7b",
+                                                                  "bytes":  217
+                                                              },
+                        "anwendung/app.js":  {
+                                                 "sha256":  "42ed4d0f34272532bc41bce153119e20983e0d64f4260f5fdd89a7478ab26b6d",
+                                                 "bytes":  28301
+                                             },
+                        "anwendung/config.js":  {
+                                                    "sha256":  "4d88bb596e773dac758d0e4cd3e33a3e53dc7b3b2ebba8adadba3a83b5efcf1f",
+                                                    "bytes":  708
+                                                },
+                        "anwendung/data.js":  {
+                                                  "sha256":  "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+                                                  "bytes":  6063
+                                              },
+                        "anwendung/domain.js":  {
+                                                    "sha256":  "46d49ded878db343af9929d3b07d004a400b8478402656c660642dc1800121ca",
+                                                    "bytes":  5922
+                                                },
+                        "anwendung/failover-tests.mjs":  {
+                                                             "sha256":  "9721129a2e85ff29a253e8fa67da333564cf2b345b8be144d70f0ab80384d14b",
+                                                             "bytes":  4469
+                                                         },
+                        "anwendung/feature-tests.mjs":  {
+                                                            "sha256":  "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+                                                            "bytes":  6598
+                                                        },
+                        "anwendung/game-tests.mjs":  {
+                                                         "sha256":  "454c991c01c78fcf093650126ca589c72b6113184ea31e6d58edc5612bd7d34d",
+                                                         "bytes":  5817
+                                                     },
+                        "anwendung/game.js":  {
+                                                  "sha256":  "edeaef487d9a0be044c46be93509977bc2a833af80c74cc884107eea76dbe2c1",
+                                                  "bytes":  7768
+                                              },
+                        "anwendung/index.html":  {
+                                                     "sha256":  "f874b6de232e9ec3f1f158d6481c521ebfa6ec0796867827acbcf9bc722c6210",
+                                                     "bytes":  25234
+                                                 },
+                        "anwendung/live-tests.mjs":  {
+                                                         "sha256":  "c659829dbe58578784cfbd476b5f3318d8ee529e1446d04c2a609f24885172d8",
+                                                         "bytes":  17203
+                                                     },
+                        "anwendung/live-ui.js":  {
+                                                     "sha256":  "28a5e773b47c362fe76bedeb9528980d9894b023fbdd045a317718e2e88dc39a",
+                                                     "bytes":  7623
+                                                 },
+                        "anwendung/live.js":  {
+                                                  "sha256":  "86c0f568350d1b7bbe2e61c255bd8dac3fe8028fcfc58cd7076c7f59e701990b",
+                                                  "bytes":  9761
+                                              },
+                        "anwendung/map-tests.mjs":  {
+                                                        "sha256":  "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+                                                        "bytes":  4315
+                                                    },
+                        "anwendung/map.js":  {
+                                                 "sha256":  "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+                                                 "bytes":  5070
+                                             },
+                        "anwendung/package.json":  {
+                                                       "sha256":  "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a",
+                                                       "bytes":  302
+                                                   },
+                        "anwendung/server.mjs":  {
+                                                     "sha256":  "757e173aa53d3b8b36d2ee2e35fc5c79317e084f510fc666a1fa3af325badeaf",
+                                                     "bytes":  1874
+                                                 },
+                        "anwendung/styles.css":  {
+                                                     "sha256":  "9a1791e81bc6d13b3ac21eb90e489445d3ff9d8dce92c4ceb1aa56bd1532dfaf",
+                                                     "bytes":  65541
+                                                 },
+                        "anwendung/tests.mjs":  {
+                                                    "sha256":  "898e4859ef6d2db634b1f48680e75dd0757e830e6d4b551efc5ce962cdc84ca5",
+                                                    "bytes":  5437
+                                                },
+                        "anwendung/theme-tests.mjs":  {
+                                                          "sha256":  "288b490b29d8cdc7bf95090428f85500bc45f2714a9935bd618e425953801753",
+                                                          "bytes":  4358
+                                                      },
+                        "anwendung/theme.js":  {
+                                                   "sha256":  "31629dc150ea7f74d5bd335e15112cce92b78d2f84737bcb6e67686c85f6262a",
+                                                   "bytes":  1695
+                                               },
+                        "anwendung/jump.js":  {
+                                                  "sha256":  "3e852fc87a23ef1a18df2618e2fabdff234c8a725c5267c79844db524ef18ab7",
+                                                  "bytes":  9834
+                                              },
+                        "anwendung/jump-tests.mjs":  {
+                                                         "sha256":  "e1262b66f0377d3d867cbe48db9338e419ab2e3fe8016760f9210cbe62a355f4",
+                                                         "bytes":  6386
+                                                     },
+                        "anwendung/arcade.js":  {
+                                                    "sha256":  "a25ba2fe24a25aba56d9fbb7ac4e20c89a01566b781d99aecfe437e37e67d66c",
+                                                    "bytes":  19606
+                                                },
+                        "anwendung/arcade-tests.mjs":  {
+                                                           "sha256":  "c69c1ecee9095d276bba2f7b1bb6113d5c789a5f4a2a842a5ff3e16d3db0f47a",
+                                                           "bytes":  12205
+                                                       },
+                        "anwendung/arcade-art.js":  {
+                                                        "sha256":  "3fa47f194cb3a5e0c56daaf2d06a291762b1db64afb282f92df8dac0b034de3a",
+                                                        "bytes":  6803
+                                                    }
+                    },
+    "supplements":  {
+                        "README.md":  {
+                                          "sha256":  "81f3e8684ef1cf39e77e87934eb6dd6c447338cef242a86398327f73d1a57775",
+                                          "bytes":  642
+                                      },
+                        "PRUEFPROTOKOLL.md":  {
+                                                  "sha256":  "2f2b3cefa5ed3b5ccd60945e4d96041d47882c292622522c8388998062b3c8db",
+                                                  "bytes":  1041
+                                              }
+                    },
+    "checks":  {
+                   "automated":  113,
+                   "browser":  "Sichtprüfung dieser Fassung offen.",
+                   "independentReview":  "Lesende Prüfung durchgeführt. Befunde korrigiert, siehe Prüfprotokoll."
+               }
+}

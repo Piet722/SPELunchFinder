@@ -1,0 +1,85 @@
+# SPE Lunchfinder – fortlaufender Projekt- und Änderungsverlauf
+
+Stand der Erfassung: 2026-12-01 · Dokumentfassung 0003
+
+Die bisherigen Schritte wurden rückwirkend in Gesprächsreihenfolge erfasst. Das Erfassungsdatum ist nicht als minutengenauer Zeitstempel der früheren Arbeiten zu lesen. Originalquellen stehen vollständig in IDEEN.md. Neue Einträge werden angehängt; historische Aussagen werden nicht rückwirkend umgeschrieben. Korrekturen bekommen einen eigenen Eintrag.
+
+## H-001 – Projekt angelegt
+
+**Quelle/Auftrag:** E-001.
+
+**Umfang:** Lokaler SPE-Lunchfinder-Prototyp mit Standort, zwei Quellen, Küche/Budget/Bewertung, Distanz-/Beispielzeitfilter, Restaurantkarten, lokalen persönlichen Tipps und Vergleich. Projektdateien index.html, styles.css, data.js, domain.js, app.js, server.mjs, tests.mjs, package.json und README.md angelegt.
+
+**Datenstand:** Sechs fiktive Restaurants und vier Hamburger Beispielorte. Echte Geolocation und Luftlinienberechnung; keine echte Suche, kein Routing, keine Tischverfügbarkeit und keine SPE-Anmeldung. Lokale Notizen sind keine gemeinsame Teamdatenbank.
+
+**Nachweis:** 20 automatisierte Prüfungen bestanden; zusätzliche simulierte DOM-Prüfungen für Filter, Vergleich, Notizen und Standortfälle. Keine abgeschlossene visuelle Browserabnahme dokumentiert.
+
+## H-002 – Wünsche und Grenzen präzisiert
+
+**Quelle/Auftrag:** E-002.
+
+**Inhalt:** Genaue Essensangabe und „deftig“, lokale Quellen/Geheimtipps, Fuß-/Autowahl, Tischsituation und Rezensionen, Schnellessen/Restaurant sowie interaktive Karte. Vier verbindliche Grenzen ergänzt.
+
+**Umsetzung:** Bestehenden Stand gelesen und Änderungsumfang vorgeschlagen. Zu diesem Zeitpunkt keine Projektdateien geändert. Rückfrage, ob nur Dokumentation oder auch Funktionsausbau erfolgen soll, blieb offen.
+
+**Folge:** Neue Wünsche sind im Zielumfang erfasst, aber nicht pauschal als bereits umgesetzte oder freigegebene Funktionen zu behandeln.
+
+## H-003 – Design modernisiert
+
+**Quelle/Auftrag:** E-003.
+
+**Umfang:** Dunkelblauer Kopfbereich, Mint-Akzente, Typografie, Quellenflächen, Restaurantkarten, Formular-/Dialogdarstellung und mobile Abstände überarbeitet. Geändert: styles.css und die theme-color-Angabe in index.html.
+
+**Erhalt:** Hashvergleich bestätigte unveränderte app.js, domain.js, data.js, README.md und tests.mjs. HTML-Inhalte blieben bis auf die Themenfarbe unverändert. Kein neuer Funktionsumfang und keine Änderung von Restaurantdaten.
+
+**Nachweis:** 20 bestehende Prüfungen bestanden. Eine reale visuelle Browserprüfung ist für diesen Designstand nicht dokumentiert.
+
+## H-004 – Vollständige Artefakte und laufende Pflege eingerichtet
+
+**Quelle/Auftrag:** E-004.
+
+**Umfang:** Die Originalbeiträge wurden vollständig mit Quellen-IDs gesichert. Vision, Produktspezifikation, Design, Technik, Entscheidungen, verbindliche Regeln und dieser Verlauf wurden als eigenständige vollständige Dateien angelegt. README verweist auf den Projektverlauf. AGENTS.md hält die Pflegevorgaben für künftige Arbeiten fest.
+
+**Versionierung:** Die bisherige README wird unverändert als Baseline 0000 aufbewahrt. Dokumentfassung 0001 enthält vollständige Kopien aller acht aktuellen Fachartefakte sowie ein Manifest mit Dateihashes. Es handelt sich nicht lediglich um Änderungsnotizen.
+
+**Fachliche Klarstellung:** Der vorhandene automatische Wechsel von Minutenfilter auf Kilometer beim Wechsel zu GPS ist als bekannte Abweichung zu G-04 dokumentiert. Die Anwendungslogik wurde in diesem Dokumentationsauftrag nicht geändert. Weitere offene Fragen sind in ENTSCHEIDUNGEN.md festgehalten.
+
+**Prüfplan dieses Schritts:** Vollständigkeit der vier Originalbeiträge, interne Verweise, Übereinstimmung von aktuellen Artefakten und Vollkopien sowie unveränderte Anwendungsdateien werden vor Abschluss kontrolliert. Das konkrete Ergebnis steht im Prüfprotokoll der Version 0001.
+
+## Schema für künftige Einträge
+
+Jeder neue Eintrag enthält eine fortlaufende H-ID, Erfassungsdatum, Quelle beziehungsweise ausdrücklichen Auftrag, konkreten Umfang, betroffene Dateien, Umsetzungsstand, offene Entscheidungen und tatsächlich ausgeführte Prüfungen. Bei fachlicher Änderung wird zusätzlich eine neue Vollversion der Artefakte unter versionen/ angelegt. Die aktuellen Dateien behalten ihre festen Namen, damit sie als laufende Arbeitsgrundlage verwendet werden können.
+
+## H-005 – Vollständiges Redesign und gespeicherter Hell-/Dunkelmodus
+
+**Erfassungsdatum:** 2026-12-01. **Quelle/Auftrag:** E-005; laufende Dokumentationspflege gemäß E-004.
+
+**Umfang:** Vollständig neues visuelles System mit hellem Grau beziehungsweise Anthrazit, warmen Orange-Akzenten, statischem Hintergrundraster, offenem Einstieg und neu angeordneten Restaurantkarten. Header, Suchpanel, Quellenflächen, mobile Anordnung, Dialoge, Vergleich und Statusflächen wurden neu gestaltet. Die Navigation bietet die ausdrücklich gewünschte Hell-/Dunkelwahl. Ein eigener Theme-Baustein wendet gespeicherte Einstellungen vor dem Stylesheet an, folgt ohne persönliche Wahl dem System und hält die Farbauswahl getrennt von persönlichen Tipps.
+
+**Geänderte Anwendungsdateien:** index.html, styles.css, server.mjs und tests.mjs. Neu: theme.js und theme-tests.mjs. Der lokale Server liefert auch theme.js aus; npm test umfasst die neuen Theme-Prüfungen. README ergänzt die Bedienung der Farbauswahl. app.js, domain.js und data.js sind per SHA-256 gegenüber dem Arbeitsbeginn unverändert. Alle bisherigen statischen HTML-IDs und sichtbaren Textinhalte bleiben erhalten; hinzugefügt wurden die beauftragten Theme-Steuerelemente.
+
+**Prüfergebnis:** 30 automatisierte Prüfungen bestanden, davon 20 bestehende Daten-/Strukturprüfungen und 10 neue DOM-Simulationen zu Systemdarstellung, Speicherung, Knopfzustand, Neustart, Speicherfehlern und Tab-Synchronisierung. 40 ausgewählte aktive Text-/Flächenkombinationen wurden rechnerisch auf Kontrast geprüft; Minimum 4,73:1. Eine zunächst schwache Hilfstextfarbe wurde vor Abschluss abgedunkelt. Eine reale visuelle Browser-/Smartphoneprüfung ist nicht abgeschlossen. Die Tests ersetzen keine vollständige Browser- oder Barrierefreiheitsabnahme.
+
+**Dokumentation und Versionierung:** E-005 vollständig aufgenommen, Vision, Produktspezifikation, Design, Technik und Entscheidungen fortgeschrieben. Die verbindlichen Regeln bleiben inhaltlich unverändert. Version 0002 enthält alle acht Fachartefakte als Vollkopien, die gültige Pflegeanweisung, Manifest und Prüfprotokoll. Die bisherigen Versionen 0000 und 0001 bleiben erhalten.
+
+**Offene Punkte:** Vorhandene Produktwünsche und bekannte Abweichungen bleiben mit ihrem bisherigen Status dokumentiert. Insbesondere wurden weder die offene Karte und Suchanbindungen noch der bekannte Minuten-zu-GPS-Fallback geändert. Eine abschließende Nutzerabnahme des neuen Designs steht aus.
+
+## H-006 – Software vervollständigt und echte Restaurantdienste angebunden
+
+**Erfassungsdatum:** 2026-12-01. **Quelle/Auftrag:** E-006 und ausdrückliche Ergänzung E-007; Dokumentationspflege gemäß E-004 und AGENTS.md.
+
+**Ausgangsbefund / Korrektur früherer Statusaussagen:** Der Arbeitsordner enthielt bereits zusätzliche Gericht-/Deftig-/Quellen-/Essensart-/Reservierungsfilter, getrennte Beispiel-Gehzeiten, eine Leaflet-Karte und die Korrektur des automatischen GPS-Zeitfallbacks. Dazu existierten 15 Featuretests; insgesamt bestanden beim Arbeitsbeginn 45 Tests. Diese Zwischenänderungen waren in Dokumentfassung 0002 noch nicht erfasst. Ihr früherer Zeitpunkt und Auftrag werden nicht nachträglich behauptet. Im aktuellen Auftrag wurden sie geprüft, übernommen und vollständig dokumentiert.
+
+**Umfang:** Getrennte Datenmodi für echte Restaurants und erhaltene Beispiele. Photon-Adresssuche mit bewusster Kandidatenauswahl; Overpass-Suche nach realen benannten Restaurants/Imbissen/Cafés; Quellenlinks, ursprünglicher Abrufzeitpunkt und unbekannte Datenfelder; OSRM/FOSSGIS-Routen für Auto und Fuß mit strikt getrennten Ursprüngen/Profilen. Externe Dienste werden erst nach Nutzeraktion abgefragt. Serielle Anfragen, Sitzungscache, Timeout, Abbruch und Schutz gegen verspätete Antworten. Filter bleiben aktiv. Echtbetrieb verwendet keine Demoersatzdaten.
+
+**Weitere Änderungen:** Unvollständige Preise/Bewertungen validieren; Notizen zu echten Restaurants separat speichern und nicht als verifizierte SPE-Quelle ausgeben; Vergleich und Ausgangspunkte je Datenmodus erhalten. Karteninitialisierung wartet auf Skript und CSS, Fehlerpfade sind erneut nutzbar und Kachelfehler bleiben sichtbar. Echte/Beispielkennzeichnung auch in Karte und Vergleich. Server liefert neue Skripte und besitzt einen testbaren Handler.
+
+**Begrenzungen:** Höchstens 300 OSM-Einträge je Suche; mögliche Begrenzung bleibt sichtbar. Routenaktion für höchstens zwölf nahe Kandidaten innerhalb des gewählten km-Suchbereichs. Minutenmodus ist keine vollständige Erreichbarkeitssuche. Berechnete Zeiten enthalten keinen Live-Verkehr. Preise, Sternebewertungen, echte Speisekarten, Tischverfügbarkeit, kuratierte lokale Quellen und gemeinsame/verifizierte SPE-Empfehlungen fehlen weiterhin. Öffentliche Dienste sind austauschbar; Team-/Dauerbetrieb ist nicht eingerichtet.
+
+**Geänderte Anwendungsdateien:** app.js, domain.js, index.html, styles.css, map.js, server.mjs, tests.mjs, package.json. **Neue Anwendungs-/Prüfdateien:** config.js, live.js, live-ui.js, live-tests.mjs und map-tests.mjs. README.md sowie die betroffenen vollständigen Fachartefakte wurden aktualisiert. data.js, theme.js, theme-tests.mjs, feature-tests.mjs und AGENTS.md sind per SHA-256 gegenüber dem Arbeitsbeginn unverändert. REGELN.md bleibt inhaltlich und byteweise erhalten.
+
+**Tatsächlich durchgeführte Prüfungen:** 74 automatisierte Prüfungen bestanden: 20 Basis-, 10 Theme-, 15 Feature-, 23 Live-/UI-/Serverhandler- und sechs Kartenadapterprüfungen. Providerantworten und UI sind dabei simuliert. Ausführung über die bereitgestellte Node-Laufzeit; node und npm waren in der normalen PowerShell nicht verfügbar. Lokaler Server auf 127.0.0.1:4173 gestartet; GET auf /, /live.js, /live-ui.js und /map.js mit HTTP 200 und nicht leeren Antworten geprüft.
+
+**Nicht abgeschlossene Prüfungen:** Direkte externe Testabfragen wurden mit EACCES blockiert. Der Browserhost war nicht verfügbar; die native Browserprüfung scheiterte am Ablauf der App-Freigabe. Kein erfolgreicher Live-Durchlauf, keine reale Desktop-/Smartphoneprüfung und keine vollständige Barrierefreiheits- oder Druckabnahme werden behauptet. Dies ist keine rein dokumentarische Änderung; Anwendungsdateien wurden ausdrücklich geändert.
+
+**Versionierung und Dokumentprüfung:** E-006/E-007 im Wortlaut aufgenommen, aktuelle Vollfassungen und Index auf 0003 gestellt. Neuer unveränderlich aufzubewahrender Ordner 0003 mit acht Vollkopien, AGENTS-projekt.txt, README, SHA-256-Manifest, automatisierten Testergebnissen und Prüfprotokoll. Alte Originalbeiträge und Versionen bleiben erhalten. Interne Dateiverweise, Quellenvollständigkeit und Snapshot-Gleichheit werden im zugehörigen Prüfprotokoll nachgewiesen.

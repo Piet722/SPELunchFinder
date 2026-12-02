@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "version": "0003",
+  "capturedOn": "2026-12-01",
+  "purpose": "E-006/E-007 – Softwareausbau und echte Restaurantanbindung",
+  "artifacts": {
+    "IDEEN.md": {
+      "sha256": "d0590d35fc402d730009a6b901cc4fb80d7e01500736b1b45279320c4186475c",
+      "bytes": 5870
+    },
+    "VISION.md": {
+      "sha256": "37a37450cb69d89f91086eda868250f41352c02e5e81195f1b78f28278bb6296",
+      "bytes": 5149
+    },
+    "SPEZIFIKATION.md": {
+      "sha256": "6a9f3db015c4c64115f77d8b0fd894e05396b331863bcc2196f2602e7e64af70",
+      "bytes": 21294
+    },
+    "DESIGN.md": {
+      "sha256": "f95c435d8a183c56fe8bfc91d9d0854380b56792c857370eddb210b1a5fec486",
+      "bytes": 12286
+    },
+    "TECHNIK.md": {
+      "sha256": "c9fb1945ea0983e56006fbd592b2743145005e7eb7daa36e24440f91036c63d9",
+      "bytes": 14701
+    },
+    "ENTSCHEIDUNGEN.md": {
+      "sha256": "7e4b3a351e0b60e16c6eb53cca1de959aaf040a3bfe397fd087297b79945e8ac",
+      "bytes": 7482
+    },
+    "REGELN.md": {
+      "sha256": "8d44f9e71d3bc1d9271a01e43fcabb2f7aa80a7a7ef17293e1fcdb5e7ea355d9",
+      "bytes": 5121
+    },
+    "VERLAUF.md": {
+      "sha256": "b3924abce09efc0c8e01c41d963a5ba7dff3ec6a8e0fc37651669553b951ced8",
+      "bytes": 11200
+    }
+  },
+  "applicationBefore": {
+    "app.js": "e9a8db6d9d8a30bf5900a50e6f36352a8e53dce202b92c04451a6e74f8fd48b3",
+    "domain.js": "3ad3c1b3cd249f4d44329189cee088882c07ddfae6cb8ed95e6ed7454a1a67fe",
+    "data.js": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+    "index.html": "15f37da37434b27e691c6a0769ed6262166778bfeb1ddd84c08d2814b9f11d6f",
+    "styles.css": "3d1a6f2ac649b2b7558e791fc03df39f718f0be9e2f06d76c1a339425f72e138",
+    "map.js": "a346ff373144f320a78e7a3c96cf62b41ed14a3692b8e638b38bd228eb6c507a",
+    "server.mjs": "6f99ef86ae88846d68be21bdb5f634d7286fab80032e4622f1e186a8b42fd369",
+    "tests.mjs": "21621d5f0edd4a34b2d17d94710ced1d6b27b08470de61e478cfe5f0bc3ca5ee",
+    "feature-tests.mjs": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+    "AGENTS.md": "fd46fd17da0a60b414464cea68b8b43d3ea7b294d9f70c4f78eab517830d5f76"
+  },
+  "applicationAfter": {
+    "index.html": "8fc07563ee100606f12e97ec1a1a74be3529c1fa071cdf1a673ed8c10fb77e0f",
+    "styles.css": "40292233a872d2424b635435bb1ce232752740bb314128e6b6f5a70c23a8b6f0",
+    "data.js": "6ec9edfe2b5f21c296436d1f092b4e29c738c5dd3a8c679a3d5c5649b7d97e1a",
+    "domain.js": "247ea69673754e793c9d6c660b3f7558160e2036ff95b1997bbc0e8e2e267078",
+    "app.js": "917bfa507372ce8f0cf787edafa3c6f84b72ba57ebea82829916da157f682f32",
+    "theme.js": "33a6d60d64258afe8f0f6258ab6bb3ca57e7b2b41f8fd26be5faf24a3d9fbf8b",
+    "map.js": "0edcdc31f52cf22940d4e1f3c1e3cf61c9df289ed0ce197d6bcd2595424fe2a7",
+    "config.js": "efc3070ffb2bb034aca5597af73d0f59883d26f7d6dba90adf9ef877afea7dfe",
+    "live.js": "f181bf53be78dbe5cd48aa3995c53a5a6b0b1f4c2cec70e54ac24da8ca6af8f5",
+    "live-ui.js": "58411034acc3cdf3105be1c5c656d546a9cdce67e98cb32ab798c8e371fc4b13",
+    "server.mjs": "e853c684d841660ea1ec70199f7d90f4c5f663e213f9a5c11b30ac24f4927d12",
+    "tests.mjs": "4ad0c809b3eaf72decb00248d123d3641cc6eb78208e74871613874804757894",
+    "theme-tests.mjs": "447a91190cec92adbaa0360c3869aa93a38d777a2db6e6560e8099ebb098f114",
+    "feature-tests.mjs": "2cd746562885a72cf0cf51d7b487008d493192faa7b2a4f5f746a004235380fa",
+    "live-tests.mjs": "6effb102124fd831bbae0ef5439e6167ae7b0161349f191c90b9871780ae64e9",
+    "map-tests.mjs": "6bf9eb4064f6cc97d12ab2e6a9882fa7673118e69c23ca2d9ac12756c2738a69",
+    "package.json": "dd04d5673e303444d2ba8a364f8cbc70c4a3bb0d71c7d2b36517e2be5c3a267a"
+  },
+  "tests": {
+    "passed": 74,
+    "base": 20,
+    "theme": 10,
+    "features": 15,
+    "liveSimulations": 23,
+    "mapSimulations": 6
+  },
+  "visualBrowserCheck": "not completed; app approval timed out",
+  "liveProviderCheck": "not completed; direct network access EACCES",
+  "localHttpChecks": [
+    {
+      "path": "/",
+      "status": 200
+    },
+    {
+      "path": "/live.js",
+      "status": 200
+    },
+    {
+      "path": "/live-ui.js",
+      "status": 200
+    },
+    {
+      "path": "/map.js",
+      "status": 200
+    }
+  ],
+  "projectInstructions": {
+    "file": "AGENTS-projekt.txt",
+    "sha256": "fd46fd17da0a60b414464cea68b8b43d3ea7b294d9f70c4f78eab517830d5f76"
+  },
+  "unchangedApplicationFiles": [
+    "data.js",
+    "theme.js",
+    "theme-tests.mjs",
+    "feature-tests.mjs",
+    "AGENTS.md"
+  ],
+  "supplements": {
+    "README.md": {
+      "sha256": "f63680f282656790423fc6b3949a5def60755f108a0387b44e6196a648ccc2a1"
+    },
+    "TESTERGEBNISSE.json": {
+      "sha256": "5b58d6aa32c220e67919a22d1f8dc3c3402e0bb85058343a8e7b4e7a1690abc6"
+    },
+    "PRUEFPROTOKOLL.md": {
+      "sha256": "cd87d94c86b6fe0612696868b24869d67f4212631424a29d0c42e5c63e1b1a03"
+    }
+  },
+  "documentationValidation": {
+    "internalFileLinks": 39,
+    "missingLinks": 0,
+    "snapshotCopiesMatched": 8,
+    "historicalArtifactsMatched": 16,
+    "originalSourcesPreserved": "E-001 bis E-005",
+    "sourcesTotal": 7
+  }
+}

@@ -1,0 +1,53 @@
+# SPE Lunchfinder – Produktvision
+
+Stand: 2026-12-01 · Dokumentfassung 0006
+Grundlage: E-001 und E-002 in IDEEN.md; E-005 ergänzt die Darstellungsanforderung; E-006 und E-007 beauftragen die Umsetzung und externe Restaurantdaten. Die folgende Arbeitsfassung formuliert die daraus abgeleitete Vision. Sie erteilt keine zusätzliche Funktionsfreigabe.
+
+## Anlass und Zielgruppe
+
+SPE-Mitarbeiter sind nach einem Termin unterwegs und möchten am Handy entscheiden, wo sie essen können. Dafür brauchen sie eine kompakte, verlässliche Entscheidungsgrundlage: passendes Essen, ein akzeptabler Preis, vertretbarer Weg und eine nachvollziehbare Einschätzung, wie ein Tisch zu bekommen ist. Das Wissen von Kollegen und lokalen Quellen soll bei dieser Entscheidung sichtbar helfen.
+
+## Produktziel
+
+Der Lunchfinder bringt die persönlichen Wünsche mit belegbaren Restaurantangaben zusammen. Ein Nutzer soll erkennen können, welche Treffer zu seinem Budget, seinem Essenswunsch, seinem Aufenthaltswunsch und seiner maximalen Anreise passen. Die Quelle und die Grenzen jeder Aussage müssen erkennbar bleiben.
+
+Das Teamwissen ist ein wesentlicher Teil des Produkts: eine konkrete Empfehlung zu Parkplatz, Gericht oder Reservierung kann im Alltag mehr helfen als eine alleinstehende Sternebewertung. Deshalb stehen persönliche Hinweise unmittelbar beim Restaurant und sind einem Verfasser beziehungsweise einer Quelle zugeordnet.
+
+## Fragen, die das Produkt beantworten soll
+
+1. Was kostet mich das Essen ungefähr pro Person?
+2. Gibt es die gewünschte Küche oder das konkret gesuchte Gericht?
+3. Kennt jemand vor Ort oder aus dem SPE-Team einen passenden Geheimtipp?
+4. Wie weit ist das Ziel entfernt, und wie lange brauche ich zu Fuß oder mit dem Auto?
+5. Wie bekomme ich einen Tisch, und welche Aussagen über Wartezeit oder Auslastung sind tatsächlich belegt?
+6. Passt der Ort für schnelles Essen oder für ein Essen im Sitzen?
+7. Wo liegen die passenden Treffer auf einer interaktiven Karte?
+
+Diese sieben Fragen sind der gewünschte Zielumfang aus E-002. Noch fehlende Funktionen werden in der Spezifikation als offen geführt.
+
+## Vorgesehener Nutzungsvorgang
+
+Der Nutzer legt seinen Ausgangspunkt fest und wählt Budget, gewünschtes Essen und maximale Anreise. Er wählt auch das Verkehrsmittel sowie Schnellessen oder belegte Sitzplätze. Die ausgewählten Quellen liefern Kandidaten. Jeder Treffer muss die aktiven Bedingungen erfüllen; unbekannte Eigenschaften dürfen nicht stillschweigend als passend behandelt werden.
+
+Die Liste zeigt die entscheidungsrelevanten Angaben direkt. Die gewünschte Karte stellt dieselben gefilterten Restaurants räumlich dar. Persönliche SPE-Notizen und belegte lokale Hinweise ergänzen Preis, Küche, Weg, Bewertung, Parken und Reservierung. Sind echte Kontaktangaben vorhanden, kann der Nutzer die Route öffnen, anrufen oder zur Reservierung wechseln.
+
+## Qualitätsmaßstäbe
+
+- **Verlässlichkeit:** Tatsachen, Erfahrungsberichte, Schätzungen und Beispieldaten bleiben unterscheidbar.
+- **Filtertreue:** Das Produkt zeigt bei einem aktiven harten Kriterium keinen Treffer, dessen Eignung dafür nicht belegt ist. Eine leere Trefferliste ist ein zulässiges Ergebnis.
+- **Nachvollziehbarkeit:** Eine Bewertung braucht Anzahl und Herkunft; ein lokaler Tipp braucht eine Quelle; ein Verfügbarkeitshinweis braucht einen passenden Zeitpunkt und eine geeignete Datengrundlage.
+- **Mobile Bedienbarkeit:** Standort und wesentliche Filter stehen vor den Ergebnissen. Texte und Aktionen sind am Handy lesbar und erreichbar.
+- **Anpassbare Darstellung:** Die vollständig neu gestaltete Oberfläche bietet gemäß E-005 einen hellen und einen dunklen Modus. Die Auswahl wird auf dem Gerät gespeichert, soweit der Browser dies erlaubt; ohne eigene Auswahl folgt die Darstellung dem System.
+- **Kontrollierter Ausbau:** Neue Funktionen und Änderungen an vorhandenen Elementen folgen dem vereinbarten Umfang und den ausdrücklichen Nutzeraufträgen.
+
+## Gegenwärtiger Reifegrad
+
+Gemäß E-010 öffnet die Startdatei Lunchfinder starten.cmd die lokale Anwendung per Doppelklick ohne Node-Installation. Dabei gelten die dokumentierten Grenzen der direkten Dateiansicht.
+
+Es existiert ein lokal nutzbarer, interaktiver Prototyp mit markierten Beispieldaten. Er dient zur Erprobung von Struktur, Darstellung, Filtern, Vergleich und persönlichen Notizen. Standortfreigabe und Luftlinienberechnung arbeiten tatsächlich; die Restaurantinformationen und Fahrzeitwerte stammen aus fiktiven Datensätzen. Zusätzlich besteht ein getrennter Modus für echte OSM-Restaurants über Overpass, freie Adresssuche über Photon und berechnete Fuß-/Autorouten über OSRM/FOSSGIS. Die interaktive Karte nutzt Leaflet und OpenStreetMap. Externe Abfragen erfolgen nach einer Nutzeraktion. Preise, Bewertungen, Speisekarten, Tischverfügbarkeit und verifizierte Teamempfehlungen werden durch diese Anbindungen nicht geliefert. Die Implementierung ist mit simulierten Antworten geprüft. Nach der Fehlerbehebung E-008/E-009 wurden am 2026-12-01 im echten Edge-Browser 300 OSM-Einträge im öffentlichen Ausgangspunkt Hamburg/Zentrum bei 5 km geladen und als passende Treffer angezeigt. Der erfolgreiche Restaurantabruf ist ein einzelner Live-Nachweis, keine Garantie der öffentlichen Dienste. Adresssuche, Routen, Karte, Mobilansicht und umfassende visuelle Abnahme bleiben gesondert offen.
+
+Die Vision beschreibt das Zielprodukt. Welche Teile schon vorhanden sind, welche Wünsche noch offen sind und wo Entscheidungen fehlen, wird vollständig in SPEZIFIKATION.md und ENTSCHEIDUNGEN.md gepflegt.
+
+## Beauftragte Weiterentwicklung der Zuverlässigkeit
+
+E-011 verlangt wegen wiederkehrender Suchausfälle einen zuverlässigeren Restaurantanbieter, bevorzugt Google. Gewünscht ist eine verlässlich nutzbare Suche. Der Weg über strukturierte Google-Treffer innerhalb der Anwendung oder eine externe Google-Maps-Suche ist noch offen; die benötigte Zugangseinrichtung ist nicht erfolgt. Dies ist ein aktueller Änderungsauftrag, keine bereits implementierte Google-Funktion.

@@ -1,0 +1,13 @@
+{
+  "name": "spe-lunchfinder",
+  "version": "0.2.0",
+  "private": true,
+  "description": "SPE Lunchfinder – echte OSM-Restaurants, berechnete Routen und getrennte Beispieldaten",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
